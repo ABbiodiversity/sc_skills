@@ -30,7 +30,7 @@ rsync -a --delete --exclude '.DS_Store' --exclude '__pycache__' \
   "$src/" "$repo_root/skills/review-code-rubric/"
 
 if grep -rn '/bgc:' "$repo_root/skills/review-code-rubric"; then
-  echo "Warning: /bgc: references above; change them to /sc_skills:" >&2
+  echo "Warning: /bgc: references above; change them to /sc-skills:" >&2
 fi
 
 python3 "$repo_root/scripts/skills.py" check

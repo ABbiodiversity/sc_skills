@@ -1,5 +1,5 @@
 {
-  "name": "sc_skills",
+  "name": "sc-skills",
   "description": "ABMI Science Centre skills for Claude: code review against the Science Centre code standards and rubric.",
   "author": { "name": "Brendan Casey" },
   "repository": "https://github.com/bgcasey/sc_skills"

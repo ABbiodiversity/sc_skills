@@ -1,7 +1,8 @@
 {
   "name": "sc-skills",
   "owner": { "name": "Brendan Casey" },
+  "description": "ABMI Science Centre skills for Claude.",
   "plugins": [
-    { "name": "sc_skills", "source": "./" }
+    { "name": "sc-skills", "source": "./" }
   ]
 }

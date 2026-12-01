@@ -311,7 +311,7 @@ def cmd_index(args) -> int:
         print(f"\n{cat}")
         for s in by_cat[cat]:
             req = " ".join(i["name"] for i in s["inputs"] if i["required"]) or "-"
-            print(f"  /sc_skills:{s['name']:<26} {s['invocation']:<6} {s['runs_in']:<10} needs: {req}")
+            print(f"  /sc-skills:{s['name']:<26} {s['invocation']:<6} {s['runs_in']:<10} needs: {req}")
     return 0
 
 
@@ -320,7 +320,7 @@ def cmd_show(args) -> int:
     if args.json:
         print(json.dumps(public(s), indent=2, ensure_ascii=False))
         return 0
-    print(f"/sc_skills:{s['name']} {s['argument_hint']}".rstrip())
+    print(f"/sc-skills:{s['name']} {s['argument_hint']}".rstrip())
     print(f"{s['title']}  [{s['category']}, {s['invocation']}, runs in: {s['runs_in']}]\n")
     print(s["summary"] + "\n")
     print("Inputs")
