@@ -1,0 +1,7 @@
+{
+  "name": "sc-skills",
+  "owner": { "name": "Brendan Casey" },
+  "plugins": [
+    { "name": "sc_skills", "source": "./" }
+  ]
+}
