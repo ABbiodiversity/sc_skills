@@ -131,6 +131,21 @@ code is ready to share, ready with fixes, or needs substantial work.>
 | Intelligibility | | | | | |
 | **Total** | | | | | |
 
+Each cell is the number of standards in that section with that rating; each row sums to the
+section's standards (Code Formatting 5, Project Structure 9, Functional Correctness 8,
+Efficiency 6, Intelligibility 7; 35 in total).
+
+- **Meets**: holds across the reviewed code, with at most isolated, trivial lapses.
+- **Needs Improvement**: partly met — followed in some files but not others, or met in form
+  but weak in substance.
+- **Not Met**: absent or broken across most of the code, or one lapse makes results wrong
+  or the code unrunnable.
+- **N/A**: does not apply to this repository.
+- **Not assessed**: not enough evidence to rate (for example, code not executed).
+
+The counts are not a score and are not weighted: one Not Met in Functional Correctness
+matters more than several in Code Formatting. Read them with the Verdict and Priority fixes.
+
 ### Strengths
 <Three to five bullets, each tied to a standard ID and evidence.>
 
@@ -139,6 +154,9 @@ code is ready to share, ready with fixes, or needs substantial work.>
 |---|---|---|---|---|---|
 
 <Up to ten rows, ranked by consequence. Group repeated lapses into one row with a count.>
+
+Ranked by consequence: #1 is the fix that matters most. Effort is a rough estimate of the
+work to make the fix: S = small, M = medium, L = large.
 
 ### Confidence
 <High / Moderate / Low that the ratings reflect the repository, with a one-line rationale
