@@ -7,14 +7,14 @@
 # outputs: dist/sc_skills.zip
 # notes:
 #   Packages the plugin for a manual upload to claude.ai. Only the
-#   plugin manifest, the skills, and the README go in the zip; the
-#   project template folders (0_data/ to 4_writing/, 1_code/, docs/)
-#   are left out. Not needed when claude.ai syncs from GitHub.
+#   plugin manifest, the skills, and the README go in the zip;
+#   scripts/ and docs/ are left out. Not needed when claude.ai
+#   syncs from GitHub.
 # ---
 
 set -euo pipefail
 
-repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$repo_root"
 
 mkdir -p dist

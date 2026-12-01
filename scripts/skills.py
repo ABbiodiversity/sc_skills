@@ -6,9 +6,9 @@ prints a lint report, a one-line-per-skill index, or help for one skill.
 Standard library only.
 
 Usage:
-    python3 1_code/python/skills.py check [NAME ...]
-    python3 1_code/python/skills.py index [--json]
-    python3 1_code/python/skills.py show NAME [--json]
+    python3 scripts/skills.py check [NAME ...]
+    python3 scripts/skills.py index [--json]
+    python3 scripts/skills.py show NAME [--json]
 """
 
 from __future__ import annotations
@@ -19,7 +19,7 @@ import re
 import sys
 from pathlib import Path
 
-REPO = Path(__file__).resolve().parents[2]
+REPO = Path(__file__).resolve().parent.parent
 SKILLS_DIR = REPO / "skills"
 
 ALLOWED_KEYS = {"name", "description", "argument-hint", "disable-model-invocation", "metadata"}

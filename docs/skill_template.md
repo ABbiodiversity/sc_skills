@@ -11,7 +11,7 @@ metadata:
 
 # Skill title
 
-<One to three sentences: what the skill does and what it hands back. `1_code/python/skills.py show` prints this as the summary.>
+<One to three sentences: what the skill does and what it hands back. `scripts/skills.py show` prints this as the summary.>
 
 ## Role
 

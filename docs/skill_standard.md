@@ -1,14 +1,14 @@
 # Skill file standard
 
-Every `skills/<name>/SKILL.md` in this plugin follows this layout. A fixed layout keeps skills predictable for the model and lets `1_code/python/skills.py` read their inputs, modifiers, and outputs. Start new skills from [skill_template.md](skill_template.md) in this folder.
+Every `skills/<name>/SKILL.md` in this plugin follows this layout. A fixed layout keeps skills predictable for the model and lets `scripts/skills.py` read their inputs, modifiers, and outputs. Start new skills from [skill_template.md](skill_template.md) in this folder.
 
 Check all skills with:
 
 ```sh
-python3 1_code/python/skills.py check          # lint every skill against this standard
-python3 1_code/python/skills.py index          # one line per skill
-python3 1_code/python/skills.py show add-task  # help for one skill
-python3 1_code/python/skills.py index --json   # machine-readable
+python3 scripts/skills.py check          # lint every skill against this standard
+python3 scripts/skills.py index          # one line per skill
+python3 scripts/skills.py show add-task  # help for one skill
+python3 scripts/skills.py index --json   # machine-readable
 ```
 
 ## Frontmatter

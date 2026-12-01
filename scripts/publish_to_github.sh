@@ -10,7 +10,7 @@
 #   the first commit, then either creates the private GitHub repo
 #   with the gh CLI or, without gh, waits while you create an empty
 #   repo on github.com and then pushes. Usage:
-#     bash 1_code/shell/publish_to_github.sh OWNER
+#     bash scripts/publish_to_github.sh OWNER
 #   e.g. OWNER=bgcasey or OWNER=ABbiodiversity. The repo is created
 #   private, per the Science Centre GitHub policy; make it public
 #   later if appropriate.
@@ -20,15 +20,15 @@ set -euo pipefail
 
 owner="${1:-}"
 if [[ -z "$owner" ]]; then
-  echo "Usage: bash 1_code/shell/publish_to_github.sh OWNER" >&2
+  echo "Usage: bash scripts/publish_to_github.sh OWNER" >&2
   exit 1
 fi
-repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$repo_root"
 url="https://github.com/$owner/sc_skills"
 
 # 1. Check the plugin before publishing ----
-python3 1_code/python/skills.py check
+python3 scripts/skills.py check
 python3 -c "import json; [json.load(open(f)) for f in \
   ('.claude-plugin/plugin.json', '.claude-plugin/marketplace.json')]"
 
@@ -41,7 +41,7 @@ grep '"repository"' .claude-plugin/plugin.json
 [[ -d .git ]] || git init -b main
 git add -A
 if git rev-parse --verify HEAD >/dev/null 2>&1; then
-  git diff --cached --quiet || git commit -m "Update plugin repository URL"
+  git diff --cached --quiet || git commit -m "Prepare sc_skills for publishing"
 else
   git commit -m "Initial commit: sc_skills plugin with review-code-rubric"
 fi

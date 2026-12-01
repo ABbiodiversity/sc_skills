@@ -9,7 +9,7 @@
 #   claude_skills (the personal bgc plugin) is the working copy of
 #   the skill. Run this after changing it there to copy the skill
 #   here, then lint it. Usage:
-#     bash 1_code/shell/sync_from_claude_skills.sh [CLAUDE_SKILLS_DIR]
+#     bash scripts/sync_from_claude_skills.sh [CLAUDE_SKILLS_DIR]
 #   CLAUDE_SKILLS_DIR defaults to ../claude_skills. Review the diff
 #   (git diff) before committing. Skip this script if sc_skills
 #   becomes the working copy instead.
@@ -17,7 +17,7 @@
 
 set -euo pipefail
 
-repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 src_root="${1:-$repo_root/../claude_skills}"
 src="$src_root/skills/review-code-rubric"
 
@@ -33,5 +33,5 @@ if grep -rn '/bgc:' "$repo_root/skills/review-code-rubric"; then
   echo "Warning: /bgc: references above; change them to /sc_skills:" >&2
 fi
 
-python3 "$repo_root/1_code/python/skills.py" check
+python3 "$repo_root/scripts/skills.py" check
 git -C "$repo_root" status --short
