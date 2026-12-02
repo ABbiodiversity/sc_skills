@@ -3,7 +3,7 @@
 # Claude skills
 ![In Development](https://img.shields.io/badge/Status-In%20Development-yellow)
 
-Claude skills for the ABMI Science Centre, for use in claude.ai, the Claude desktop app, and Claude Code.
+Claude skills for the ABMI Science Centre, for use in claude.ai, the Claude desktop app, Claude Code, and the Claude VSCode extention.
 
 ## Skills
 
