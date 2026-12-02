@@ -1,6 +1,6 @@
 <img src="docs/images/abmi_logo.png" alt="ABMI Logo" width="300" style="margin-top: 40px;">
 
-# sc_skills
+# Claude skills
 ![In Development](https://img.shields.io/badge/Status-In%20Development-yellow)
 
 Claude skills for the ABMI Science Centre, for use in claude.ai, the Claude desktop app, and Claude Code.
